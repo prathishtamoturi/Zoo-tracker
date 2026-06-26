@@ -1,0 +1,108 @@
+body{
+    font-family:Arial,sans-serif;
+    background:#FFF8FC;
+    padding:25px;
+    padding-top:70px;
+    min-height:1200px;
+    color:#555;
+}
+
+h1{
+    text-align:center;
+    color:#9A6FB0;
+}
+
+h2{
+    color:#6F86C9;
+}
+
+.intro{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.notice{
+    position:fixed;
+    top:0;
+    left:0;
+    right:0;
+    background:#F8C8DC;
+    color:#6D4C5B;
+    padding:15px;
+    text-align:center;
+    font-weight:bold;
+}
+
+.animal{
+    width:240px;
+    margin:12px 0;
+    padding:15px;
+    background:white;
+    border:2px solid #BEE6D6;
+    transition:0.3s;
+}
+
+.animal:hover{
+    background:#FFF8DA;
+    border-color:#F7B267;
+    cursor:pointer;
+}
+
+.penguin{
+    position:relative;
+    left:35px;
+    background:#FFF4D8;
+}
+
+.card{
+    position:relative;
+    width:250px;
+    margin-top:25px;
+    padding:20px;
+    background:white;
+    border:2px solid #F3C7DA;
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    background:#FFF2F8;
+    border-color:#DCA8D7;
+    cursor:pointer;
+}
+
+.badge{
+    position:absolute;
+    top:-10px;
+    right:-10px;
+    background:#FFB3C7;
+    color:white;
+    padding:6px 10px;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.zone{
+    position:sticky;
+    top:55px;
+    margin-top:30px;
+    padding:12px;
+    background:#D9E9FF;
+    color:#5B6EA6;
+    font-weight:bold;
+}
+
+.record{
+    width:250px;
+    margin:10px 0;
+    padding:12px;
+    background:white;
+    border:2px solid #C9EAD8;
+    transition:0.3s;
+}
+
+.record:hover{
+    background:#F2FFF7;
+    border-color:#A8DDBF;
+    cursor:pointer;
+}
